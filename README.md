@@ -70,44 +70,45 @@ ________________________________________________________________________________
 
 Antes
 
-Linhas independentes
-Arcos desconectados
-Contornos importados
-Desenhos explodidos
+- Linhas independentes
+- Arcos desconectados
+- Contornos importados
+- Desenhos explodidos
 
 Depois
 
-Polilinhas fechadas
-Prontas para cálculo de área
-Prontas para lotes
-Prontas para superfícies
-Prontas para parcelamentos
+- Polilinhas fechadas
+- Prontas para cálculo de área
+- Prontas para lotes
+- Prontas para superfícies
+- Prontas para parcelamentos
 
 _________________________________________________________________________________________
 
 *Casos de Uso*
 
-Delimitação de lotes.
-Conversão de levantamentos importados.
-Criação de áreas para parcelamentos.
-Preparação de geometrias para superfícies e bacias.
+- Delimitação de lotes.
+- Conversão de levantamentos importados.
+- Criação de áreas para parcelamentos.
+- Preparação de geometrias para superfícies e bacias.
 
 _________________________________________________________________________________________
 
 *Limitações*
 
 Áreas devem estar fechadas
-	A rotina somente identifica regiões totalmente fechadas.
-	Pequenas aberturas no contorno impedirão a criação da polilinha.
+- A rotina somente identifica regiões totalmente fechadas.
+- Pequenas aberturas no contorno impedirão a criação da polilinha.
 
 Desempenho
-	Em desenhos muito extensos ou contendo milhares de entidades, o tempo de processamento pode aumentar devido à análise das áreas internas.
+- Em desenhos muito extensos ou contendo milhares de entidades, o tempo de processamento pode aumentar devido à análise das áreas internas.
 
 _________________________________________________________________________________________
 
 *Resultado Esperado*
 
 Ao final da execução, a rotina retorna uma mensagem semelhante a:
+	
 	Successfully created X boundary polylines and deleted original fragmented lines.
 
 _________________________________________________________________________________________
