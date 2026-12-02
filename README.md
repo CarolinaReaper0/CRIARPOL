@@ -4,12 +4,9 @@ ________________________________________________________________________________
 
 *Descrição*
 
-	A rotina CRIARPOL foi desenvolvida para automatizar a identificação de áreas
-fechadas em desenhos CAD e converter seus contornos em polilinhas fechadas.
-	A ferramenta é especialmente útil para desenhos importados, arquivos provenientes
-de terceiros ou geometrias compostas por linhas, arcos e outros elementos fragmentados 
-que precisam ser transformados em limites contínuos para cálculos de área, parcelamentos, 
-superficies, lotes ou outras aplicações do AutoCAD e Civil 3D.
+	A rotina CRIARPOL foi desenvolvida para automatizar a identificação de áreas fechadas em desenhos CAD e converter seus contornos em polilinhas fechadas.
+	A ferramenta é especialmente útil para desenhos importados, arquivos provenientes de terceiros ou geometrias compostas por linhas, arcos e outros elementos fragmentados 
+que precisam ser transformados em limites contínuos para cálculos de área, parcelamentos, superficies, lotes ou outras aplicações do AutoCAD e Civil 3D.
 
 _________________________________________________________________________________________
 
@@ -42,16 +39,14 @@ ________________________________________________________________________________
 
 1. Seleção das Geometrias
 
-Ao executar o comando, a rotina solicita a seleção de todos os elementos que delimitam as 
-áreas:
+Ao executar o comando, a rotina solicita a seleção de todos os elementos que delimitam as áreas:
 
 	Select all fragmented geometry surrounding the areas:
 
 
 2. Identificação das Áreas
 
-A rotina calcula a área total ocupada pelos objetos selecionados e realiza uma série de 
-testes internos utilizando hatches temporários para localizar regiões fechadas.
+A rotina calcula a área total ocupada pelos objetos selecionados e realiza uma série de testes internos utilizando hatches temporários para localizar regiões fechadas.
 
 
 3. Geração das Polilinhas
@@ -106,8 +101,7 @@ ________________________________________________________________________________
 	Pequenas aberturas no contorno impedirão a criação da polilinha.
 
 Desempenho
-	Em desenhos muito extensos ou contendo milhares de entidades, o tempo de 
-processamento pode aumentar devido à análise das áreas internas.
+	Em desenhos muito extensos ou contendo milhares de entidades, o tempo de processamento pode aumentar devido à análise das áreas internas.
 
 _________________________________________________________________________________________
 
