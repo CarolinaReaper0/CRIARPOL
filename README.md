@@ -3,9 +3,9 @@ CRIARPOL - Criação Automática de Polilinhas Fechadas
 _________________________________________________________________________________________
 
 *Descrição*
-
-	A rotina CRIARPOL foi desenvolvida para automatizar a identificação de áreas fechadas em desenhos CAD e converter seus contornos em polilinhas fechadas.
-	A ferramenta é especialmente útil para desenhos importados, arquivos provenientes de terceiros ou geometrias compostas por linhas, arcos e outros elementos fragmentados 
+	
+A rotina CRIARPOL foi desenvolvida para automatizar a identificação de áreas fechadas em desenhos CAD e converter seus contornos em polilinhas fechadas.
+A ferramenta é especialmente útil para desenhos importados, arquivos provenientes de terceiros ou geometrias compostas por linhas, arcos e outros elementos fragmentados 
 que precisam ser transformados em limites contínuos para cálculos de área, parcelamentos, superficies, lotes ou outras aplicações do AutoCAD e Civil 3D.
 
 _________________________________________________________________________________________
